@@ -70,7 +70,7 @@
       font-family="Arial, Helvetica, sans-serif"
       font-size="24"
       font-weight="700">
-  587
+  601
 </text>
 
 
@@ -103,7 +103,7 @@
       font-family="Arial, Helvetica, sans-serif"
       font-size="24"
       font-weight="700">
-  667
+  681
 </text>
 
 
@@ -259,42 +259,42 @@
 
 <rect x="50"
       y="360"
-      width="385.88821815364224"
+      width="385.60521575474866"
       height="12"
       fill="#3178C6"/>
 
 
-<rect x="435.88821815364224"
+<rect x="435.60521575474866"
       y="360"
-      width="206.9845717902537"
+      width="206.83277360726984"
       height="12"
       fill="#F7DF1E"/>
 
 
-<rect x="642.8727899438959"
+<rect x="642.4379893620185"
       y="360"
-      width="96.91361403594547"
+      width="96.84253960566397"
       height="12"
       fill="#E34F26"/>
 
 
-<rect x="739.7864039798413"
+<rect x="739.2805289676825"
       y="360"
-      width="63.40207144348969"
+      width="63.3555736820416"
       height="12"
       fill="#3776AB"/>
 
 
-<rect x="803.188475423331"
+<rect x="802.6361026497241"
       y="360"
-      width="52.36692365292134"
+      width="52.32851883950838"
       height="12"
       fill="#1572B6"/>
 
 
-<rect x="855.5553990762523"
+<rect x="854.9646214892325"
       y="360"
-      width="24.00592979795215"
+      width="24.611696681578536"
       height="12"
       fill="#A78BFA"/>
 
@@ -323,7 +323,7 @@
       fill="#dce7f2"
       font-family="Arial, Helvetica, sans-serif"
       font-size="10">
-  Kotlin 24.4%
+  Kotlin 24.3%
 </text>
 
 
@@ -379,7 +379,7 @@
       fill="#dce7f2"
       font-family="Arial, Helvetica, sans-serif"
       font-size="10">
-  Java 2.8%
+  Java 2.9%
 </text>
 
 
