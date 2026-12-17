@@ -266,7 +266,7 @@
                   fill="#16283e"/>
 
             <rect x="160" y="382"
-                  width="158.89514865149974"
+                  width="158.77861825195532"
                   height="9"
                   rx="5"
                   fill="#3178C6"/>
@@ -295,7 +295,7 @@
                   fill="#16283e"/>
 
             <rect x="160" y="419"
-                  width="85.2289413253986"
+                  width="85.16643619122877"
                   height="9"
                   rx="5"
                   fill="#F7DF1E"/>
@@ -305,7 +305,7 @@
                   font-family="Arial, Helvetica, sans-serif"
                   font-size="10"
                   font-weight="600">
-                24.4%
+                24.3%
             </text>
             
 
@@ -324,7 +324,7 @@
                   fill="#16283e"/>
 
             <rect x="160" y="456"
-                  width="39.905605779506956"
+                  width="39.87633983762634"
                   height="9"
                   rx="5"
                   fill="#E34F26"/>
@@ -353,7 +353,7 @@
                   fill="#16283e"/>
 
             <rect x="160" y="493"
-                  width="26.10673530026046"
+                  width="26.087589163193602"
                   height="9"
                   rx="5"
                   fill="#3776AB"/>
@@ -382,7 +382,7 @@
                   fill="#16283e"/>
 
             <rect x="160" y="530"
-                  width="21.56285091590879"
+                  width="21.547037169209332"
                   height="9"
                   rx="5"
                   fill="#1572B6"/>
@@ -411,7 +411,7 @@
                   fill="#16283e"/>
 
             <rect x="160" y="567"
-                  width="9.88479462268618"
+                  width="10.134228045355869"
                   height="9"
                   rx="5"
                   fill="#ED8B00"/>
@@ -421,7 +421,7 @@
                   font-family="Arial, Helvetica, sans-serif"
                   font-size="10"
                   font-weight="600">
-                2.8%
+                2.9%
             </text>
             
 
@@ -440,7 +440,7 @@
                   fill="#16283e"/>
 
             <rect x="160" y="604"
-                  width="8.050612138176302"
+                  width="8.044707986558077"
                   height="9"
                   rx="5"
                   fill="#00ADD8"/>
@@ -466,7 +466,7 @@
                     fill="none"
                     stroke="#3178C6"
                     stroke-width="28"
-                    stroke-dasharray="222.4933649838832 267.59508897612454"
+                    stroke-dasharray="222.33019297430582 267.7582609857019"
                     stroke-dashoffset="0"
                     transform="rotate(-90 775 495)"/>
             
@@ -476,8 +476,8 @@
                     fill="none"
                     stroke="#F7DF1E"
                     stroke-width="28"
-                    stroke-dasharray="119.34205739089373 370.746396569114"
-                    stroke-dashoffset="-222.4933649838832"
+                    stroke-dasharray="119.25453440640844 370.8339195535993"
+                    stroke-dashoffset="-222.33019297430582"
                     transform="rotate(-90 775 495)"/>
             
 
@@ -486,8 +486,8 @@
                     fill="none"
                     stroke="#E34F26"
                     stroke-width="28"
-                    stroke-dasharray="55.87793325947461 434.2105207005331"
-                    stroke-dashoffset="-341.83542237477695"
+                    stroke-dasharray="55.836953544589015 434.2515004154187"
+                    stroke-dashoffset="-341.58472738071424"
                     transform="rotate(-90 775 495)"/>
             
 
@@ -496,8 +496,8 @@
                     fill="none"
                     stroke="#3776AB"
                     stroke-width="28"
-                    stroke-dasharray="36.55602726070802 453.53242669929966"
-                    stroke-dashoffset="-397.71335563425157"
+                    stroke-dasharray="36.52921783009544 453.5592361299123"
+                    stroke-dashoffset="-397.42168092530324"
                     transform="rotate(-90 775 495)"/>
             
 
@@ -506,8 +506,8 @@
                     fill="none"
                     stroke="#1572B6"
                     stroke-width="28"
-                    stroke-dasharray="30.193440766708214 459.8950131932995"
-                    stroke-dashoffset="-434.26938289495956"
+                    stroke-dasharray="30.17129752479035 459.91715643521735"
+                    stroke-dashoffset="-433.95089875539867"
                     transform="rotate(-90 775 495)"/>
             
 
@@ -516,8 +516,8 @@
                     fill="none"
                     stroke="#ED8B00"
                     stroke-width="28"
-                    stroke-dasharray="13.841210612412764 476.247243347595"
-                    stroke-dashoffset="-464.46282366166776"
+                    stroke-dasharray="14.190480442361736 475.897973517646"
+                    stroke-dashoffset="-464.12219628018903"
                     transform="rotate(-90 775 495)"/>
             
 
@@ -526,8 +526,8 @@
                     fill="none"
                     stroke="#00ADD8"
                     stroke-width="28"
-                    stroke-dasharray="11.272891589229987 478.81556237077774"
-                    stroke-dashoffset="-478.3040342740805"
+                    stroke-dasharray="11.264624284834213 478.8238296751735"
+                    stroke-dashoffset="-478.31267672255075"
                     transform="rotate(-90 775 495)"/>
             
 
@@ -593,7 +593,7 @@
                   font-family="Arial, Helvetica, sans-serif"
                   font-size="10"
                   font-weight="600">
-                24.4%
+                24.3%
             </text>
             
 
@@ -681,7 +681,7 @@
                   font-family="Arial, Helvetica, sans-serif"
                   font-size="10"
                   font-weight="600">
-                2.8%
+                2.9%
             </text>
             
 
