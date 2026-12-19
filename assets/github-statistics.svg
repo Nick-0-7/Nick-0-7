@@ -70,7 +70,7 @@
       font-family="Arial, Helvetica, sans-serif"
       font-size="24"
       font-weight="700">
-  609
+  623
 </text>
 
 
@@ -103,7 +103,7 @@
       font-family="Arial, Helvetica, sans-serif"
       font-size="24"
       font-weight="700">
-  689
+  703
 </text>
 
 
@@ -259,42 +259,42 @@
 
 <rect x="50"
       y="360"
-      width="385.4617216054019"
+      width="385.16688087833325"
       height="12"
       fill="#3178C6"/>
 
 
-<rect x="435.4617216054019"
+<rect x="435.16688087833325"
       y="360"
-      width="206.75580552775955"
+      width="206.59765744557492"
       height="12"
       fill="#F7DF1E"/>
 
 
-<rect x="642.2175271331614"
+<rect x="641.7645383239081"
       y="360"
-      width="96.80650187257964"
+      width="96.73245431403555"
       height="12"
       fill="#E34F26"/>
 
 
-<rect x="739.0240290057411"
+<rect x="738.4969926379437"
       y="360"
-      width="63.33199735635815"
+      width="63.28355453804277"
       height="12"
       fill="#3776AB"/>
 
 
-<rect x="802.3560263620992"
+<rect x="801.7805471759864"
       y="360"
-      width="52.30904597972678"
+      width="52.269034647123625"
       height="12"
       fill="#1572B6"/>
 
 
-<rect x="854.665072341826"
+<rect x="854.04958182311"
       y="360"
-      width="24.9188460344045"
+      width="25.549952869897048"
       height="12"
       fill="#A78BFA"/>
 
@@ -351,7 +351,7 @@
       fill="#dce7f2"
       font-family="Arial, Helvetica, sans-serif"
       font-size="10">
-  Python 7.5%
+  Python 7.4%
 </text>
 
 
@@ -365,7 +365,7 @@
       fill="#dce7f2"
       font-family="Arial, Helvetica, sans-serif"
       font-size="10">
-  CSS 6.2%
+  CSS 6.1%
 </text>
 
 
@@ -379,7 +379,7 @@
       fill="#dce7f2"
       font-family="Arial, Helvetica, sans-serif"
       font-size="10">
-  Java 2.9%
+  Java 3.0%
 </text>
 
 
