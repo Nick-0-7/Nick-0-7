@@ -70,7 +70,7 @@
       font-family="Arial, Helvetica, sans-serif"
       font-size="24"
       font-weight="700">
-  645
+  661
 </text>
 
 
@@ -103,7 +103,7 @@
       font-family="Arial, Helvetica, sans-serif"
       font-size="24"
       font-weight="700">
-  726
+  743
 </text>
 
 
@@ -202,7 +202,7 @@
       font-family="Arial, Helvetica, sans-serif"
       font-size="24"
       font-weight="700">
-  18
+  19
 </text>
 
 
@@ -259,42 +259,42 @@
 
 <rect x="50"
       y="360"
-      width="384.6341649459853"
+      width="354.91859616925257"
       height="12"
       fill="#3178C6"/>
 
 
-<rect x="434.6341649459853"
+<rect x="404.91859616925257"
       y="360"
-      width="206.3119167207856"
+      width="174.5107391403311"
       height="12"
       fill="#F7DF1E"/>
 
 
-<rect x="640.9460816667709"
+<rect x="579.4293353095836"
       y="360"
-      width="96.59866576121216"
+      width="123.55155127885742"
       height="12"
       fill="#E34F26"/>
 
 
-<rect x="737.544747427983"
+<rect x="702.9808865884411"
       y="360"
-      width="63.19602843070677"
+      width="104.38439473151253"
       height="12"
       fill="#3776AB"/>
 
 
-<rect x="800.7407758586897"
+<rect x="807.3652813199536"
       y="360"
-      width="52.19674248259102"
+      width="52.25141990719748"
       height="12"
       fill="#1572B6"/>
 
 
-<rect x="852.9375183412808"
+<rect x="859.6167012271511"
       y="360"
-      width="26.690231791412092"
+      width="23.1040273568488"
       height="12"
       fill="#A78BFA"/>
 
@@ -309,7 +309,7 @@
       fill="#dce7f2"
       font-family="Arial, Helvetica, sans-serif"
       font-size="10">
-  JavaScript 45.3%
+  JavaScript 41.8%
 </text>
 
 
@@ -323,7 +323,7 @@
       fill="#dce7f2"
       font-family="Arial, Helvetica, sans-serif"
       font-size="10">
-  Kotlin 24.3%
+  Kotlin 20.5%
 </text>
 
 
@@ -337,7 +337,7 @@
       fill="#dce7f2"
       font-family="Arial, Helvetica, sans-serif"
       font-size="10">
-  HTML 11.4%
+  Python 14.5%
 </text>
 
 
@@ -351,7 +351,7 @@
       fill="#dce7f2"
       font-family="Arial, Helvetica, sans-serif"
       font-size="10">
-  Python 7.4%
+  HTML 12.3%
 </text>
 
 
@@ -379,7 +379,7 @@
       fill="#dce7f2"
       font-family="Arial, Helvetica, sans-serif"
       font-size="10">
-  Java 3.1%
+  Java 2.7%
 </text>
 
 
