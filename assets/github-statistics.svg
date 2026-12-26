@@ -70,7 +70,7 @@
       font-family="Arial, Helvetica, sans-serif"
       font-size="24"
       font-weight="700">
-  685
+  690
 </text>
 
 
@@ -103,7 +103,7 @@
       font-family="Arial, Helvetica, sans-serif"
       font-size="24"
       font-weight="700">
-  769
+  774
 </text>
 
 
@@ -259,42 +259,42 @@
 
 <rect x="50"
       y="360"
-      width="354.45738654161113"
+      width="345.5653369617159"
       height="12"
       fill="#3178C6"/>
 
 
-<rect x="404.45738654161113"
+<rect x="395.5653369617159"
       y="360"
-      width="174.28396591997276"
+      width="165.1425749954525"
       height="12"
       fill="#F7DF1E"/>
 
 
-<rect x="578.7413524615839"
+<rect x="560.7079119571683"
       y="360"
-      width="123.39099850541898"
+      width="145.55696279282563"
       height="12"
       fill="#E34F26"/>
 
 
-<rect x="702.1323509670029"
+<rect x="706.264874749994"
       y="360"
-      width="104.24874929522002"
+      width="102.47567992951281"
       height="12"
       fill="#3776AB"/>
 
 
-<rect x="806.381100262223"
+<rect x="808.7405546795068"
       y="360"
-      width="52.18352023054136"
+      width="51.99739828352858"
       height="12"
       fill="#1572B6"/>
 
 
-<rect x="858.5646204927643"
+<rect x="860.7379529630354"
       y="360"
-      width="24.178562159356346"
+      width="22.91036925632716"
       height="12"
       fill="#A78BFA"/>
 
@@ -309,7 +309,7 @@
       fill="#dce7f2"
       font-family="Arial, Helvetica, sans-serif"
       font-size="10">
-  JavaScript 41.7%
+  JavaScript 40.7%
 </text>
 
 
@@ -323,7 +323,7 @@
       fill="#dce7f2"
       font-family="Arial, Helvetica, sans-serif"
       font-size="10">
-  Kotlin 20.5%
+  Kotlin 19.4%
 </text>
 
 
@@ -337,7 +337,7 @@
       fill="#dce7f2"
       font-family="Arial, Helvetica, sans-serif"
       font-size="10">
-  Python 14.5%
+  Python 17.1%
 </text>
 
 
@@ -351,7 +351,7 @@
       fill="#dce7f2"
       font-family="Arial, Helvetica, sans-serif"
       font-size="10">
-  HTML 12.3%
+  HTML 12.1%
 </text>
 
 
@@ -379,7 +379,7 @@
       fill="#dce7f2"
       font-family="Arial, Helvetica, sans-serif"
       font-size="10">
-  Java 2.8%
+  Java 2.7%
 </text>
 
 
