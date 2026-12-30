@@ -70,7 +70,7 @@
       font-family="Arial, Helvetica, sans-serif"
       font-size="24"
       font-weight="700">
-  710
+  716
 </text>
 
 
@@ -103,7 +103,7 @@
       font-family="Arial, Helvetica, sans-serif"
       font-size="24"
       font-weight="700">
-  797
+  806
 </text>
 
 
@@ -259,42 +259,42 @@
 
 <rect x="50"
       y="360"
-      width="342.2781680513949"
+      width="342.0503349381096"
       height="12"
       fill="#3178C6"/>
 
 
-<rect x="392.2781680513949"
+<rect x="392.0503349381096"
       y="360"
-      width="168.1645572012517"
+      width="168.05262060059286"
       height="12"
       fill="#F7DF1E"/>
 
 
-<rect x="560.4427252526466"
+<rect x="560.1029555387024"
       y="360"
-      width="146.77152467375277"
+      width="146.67382807335775"
       height="12"
       fill="#E34F26"/>
 
 
-<rect x="707.2142499263994"
+<rect x="706.7767836120602"
       y="360"
-      width="101.50088635765171"
+      width="101.4333235824045"
       height="12"
       fill="#3776AB"/>
 
 
-<rect x="808.715136284051"
+<rect x="808.2101071944646"
       y="360"
-      width="51.50277624603491"
+      width="51.468494077464904"
       height="12"
       fill="#1572B6"/>
 
 
-<rect x="860.217912530086"
+<rect x="859.6786012719296"
       y="360"
-      width="23.336782729611986"
+      width="23.88704059590066"
       height="12"
       fill="#A78BFA"/>
 
@@ -309,7 +309,7 @@
       fill="#dce7f2"
       font-family="Arial, Helvetica, sans-serif"
       font-size="10">
-  JavaScript 40.3%
+  JavaScript 40.2%
 </text>
 
 
@@ -379,7 +379,7 @@
       fill="#dce7f2"
       font-family="Arial, Helvetica, sans-serif"
       font-size="10">
-  Java 2.7%
+  Java 2.8%
 </text>
 
 
