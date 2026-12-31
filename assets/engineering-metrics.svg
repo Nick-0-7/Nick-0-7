@@ -266,7 +266,7 @@
                   fill="#16283e"/>
 
             <rect x="160" y="382"
-                  width="140.84425556275102"
+                  width="140.8310748826431"
                   height="9"
                   rx="5"
                   fill="#3178C6"/>
@@ -295,7 +295,7 @@
                   fill="#16283e"/>
 
             <rect x="160" y="419"
-                  width="69.19813789436176"
+                  width="69.19166209940653"
                   height="9"
                   rx="5"
                   fill="#F7DF1E"/>
@@ -324,7 +324,7 @@
                   fill="#16283e"/>
 
             <rect x="160" y="456"
-                  width="60.39510567726496"
+                  width="60.389453699732506"
                   height="9"
                   rx="5"
                   fill="#E34F26"/>
@@ -353,7 +353,7 @@
                   fill="#16283e"/>
 
             <rect x="160" y="493"
-                  width="41.76666265157833"
+                  width="41.762753986525674"
                   height="9"
                   rx="5"
                   fill="#3776AB"/>
@@ -382,7 +382,7 @@
                   fill="#16283e"/>
 
             <rect x="160" y="530"
-                  width="21.19290932601496"
+                  width="21.190926022136033"
                   height="9"
                   rx="5"
                   fill="#1572B6"/>
@@ -411,7 +411,7 @@
                   fill="#16283e"/>
 
             <rect x="160" y="567"
-                  width="9.835840245370862"
+                  width="9.86767395385962"
                   height="9"
                   rx="5"
                   fill="#ED8B00"/>
@@ -440,7 +440,7 @@
                   fill="#16283e"/>
 
             <rect x="160" y="604"
-                  width="6.460375065210211"
+                  width="6.459770481538897"
                   height="9"
                   rx="5"
                   fill="#00ADD8"/>
@@ -466,7 +466,7 @@
                     fill="none"
                     stroke="#3178C6"
                     stroke-width="28"
-                    stroke-dasharray="197.21755273684815 292.87090122315954"
+                    stroke-dasharray="197.19909645360178 292.88935750640593"
                     stroke-dashoffset="0"
                     transform="rotate(-90 775 495)"/>
             
@@ -476,8 +476,8 @@
                     fill="none"
                     stroke="#F7DF1E"
                     stroke-width="28"
-                    stroke-dasharray="96.89488119302624 393.19357276698145"
-                    stroke-dashoffset="-197.21755273684815"
+                    stroke-dasharray="96.88581344348974 393.202640516518"
+                    stroke-dashoffset="-197.19909645360178"
                     transform="rotate(-90 775 495)"/>
             
 
@@ -486,8 +486,8 @@
                     fill="none"
                     stroke="#E34F26"
                     stroke-width="28"
-                    stroke-dasharray="84.56841133749161 405.5200426225161"
-                    stroke-dashoffset="-294.1124339298744"
+                    stroke-dasharray="84.56049714054677 405.52795681946094"
+                    stroke-dashoffset="-294.0849098970915"
                     transform="rotate(-90 775 495)"/>
             
 
@@ -496,8 +496,8 @@
                     fill="none"
                     stroke="#3776AB"
                     stroke-width="28"
-                    stroke-dasharray="58.48388321708919 431.6045707429185"
-                    stroke-dashoffset="-378.680845267366"
+                    stroke-dasharray="58.478410098195766 431.61004386181196"
+                    stroke-dashoffset="-378.6454070376383"
                     transform="rotate(-90 775 495)"/>
             
 
@@ -506,8 +506,8 @@
                     fill="none"
                     stroke="#1572B6"
                     stroke-width="28"
-                    stroke-dasharray="29.675429047146576 460.41302491286115"
-                    stroke-dashoffset="-437.1647284844552"
+                    stroke-dasharray="29.672651920484412 460.4158020395233"
+                    stroke-dashoffset="-437.12381713583403"
                     transform="rotate(-90 775 495)"/>
             
 
@@ -516,8 +516,8 @@
                     fill="none"
                     stroke="#ED8B00"
                     stroke-width="28"
-                    stroke-dasharray="13.77266211214694 476.3157918478608"
-                    stroke-dashoffset="-466.8401575316018"
+                    stroke-dasharray="13.81723734922428 476.2712166107834"
+                    stroke-dashoffset="-466.7964690563184"
                     transform="rotate(-90 775 495)"/>
             
 
@@ -526,8 +526,8 @@
                     fill="none"
                     stroke="#00ADD8"
                     stroke-width="28"
-                    stroke-dasharray="9.046157793459017 481.0422961665487"
-                    stroke-dashoffset="-480.6128196437487"
+                    stroke-dasharray="9.045311223525408 481.0431427364823"
+                    stroke-dashoffset="-480.6137064055427"
                     transform="rotate(-90 775 495)"/>
             
 
