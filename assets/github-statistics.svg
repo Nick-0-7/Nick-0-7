@@ -70,7 +70,7 @@
       font-family="Arial, Helvetica, sans-serif"
       font-size="24"
       font-weight="700">
-  719
+  727
 </text>
 
 
@@ -103,7 +103,7 @@
       font-family="Arial, Helvetica, sans-serif"
       font-size="24"
       font-weight="700">
-  809
+  817
 </text>
 
 
@@ -259,42 +259,42 @@
 
 <rect x="50"
       y="360"
-      width="342.0183247149904"
+      width="341.81262624059696"
       height="12"
       fill="#3178C6"/>
 
 
-<rect x="392.0183247149904"
+<rect x="391.81262624059696"
       y="360"
-      width="168.03689366998725"
+      width="167.935832030385"
       height="12"
       fill="#F7DF1E"/>
 
 
-<rect x="560.0552183849777"
+<rect x="559.7484582709819"
       y="360"
-      width="146.66010184220752"
+      width="146.5718967460962"
       height="12"
       fill="#E34F26"/>
 
 
-<rect x="706.7153202271852"
+<rect x="706.3203550170781"
       y="360"
-      width="101.42383111013378"
+      width="101.36283225183028"
       height="12"
       fill="#3776AB"/>
 
 
-<rect x="808.1391513373189"
+<rect x="807.6831872689083"
       y="360"
-      width="51.46367748233037"
+      width="51.432725924534125"
       height="12"
       fill="#1572B6"/>
 
 
-<rect x="859.6028288196493"
+<rect x="859.1159131934425"
       y="360"
-      width="23.96435103080194"
+      width="24.461149770837668"
       height="12"
       fill="#A78BFA"/>
 
@@ -337,7 +337,7 @@
       fill="#dce7f2"
       font-family="Arial, Helvetica, sans-serif"
       font-size="10">
-  Python 17.3%
+  Python 17.2%
 </text>
 
 
@@ -379,7 +379,7 @@
       fill="#dce7f2"
       font-family="Arial, Helvetica, sans-serif"
       font-size="10">
-  Java 2.8%
+  Java 2.9%
 </text>
 
 
